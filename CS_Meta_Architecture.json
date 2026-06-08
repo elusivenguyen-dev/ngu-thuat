@@ -1,0 +1,292 @@
+{
+  "framework_name": "Ngũ Thuật Methodology (五術方法论)",
+  "version": "1.0",
+  "description": "Temporal-Human-Structural Intelligence Framework",
+  "layers": [
+    {
+      "layer_name": "Lớp Triết Lý Nền Tảng",
+      "layer_id": "philosophy",
+      "components": [
+        {
+          "name": "Âm Dương (陰陽)",
+          "description": "Quy luật đối lập thống nhất",
+          "applications": [
+            "Toàn bộ Ngũ Thuật"
+          ]
+        },
+        {
+          "name": "Ngũ Hành (五行)",
+          "description": "Kim-Mộc-Thủy-Hỏa-Thổ, sinh khắc",
+          "applications": [
+            "Toàn bộ Ngũ Thuật"
+          ]
+        },
+        {
+          "name": "Bát Quái (八卦)",
+          "description": "8 trạng thái vũ trụ",
+          "applications": [
+            "Kinh Dịch, Bốc, Tướng"
+          ]
+        },
+        {
+          "name": "Thiên Nhân Hợp Nhất (天人合一)",
+          "description": "Con người hòa nhập tự nhiên",
+          "applications": [
+            "Toàn bộ Ngũ Thuật"
+          ]
+        }
+      ]
+    },
+    {
+      "layer_name": "Lớp Hệ Thống Ngũ Thuật",
+      "layer_id": "five_arts",
+      "components": [
+        {
+          "name": "Sơn (山)",
+          "english": "Mountain",
+          "focus": "Self Development",
+          "key_texts": [
+            "Đạo Đức Kinh",
+            "Trang Tử",
+            "Chu Dịch Tham Đồng Khế"
+          ]
+        },
+        {
+          "name": "Y (医)",
+          "english": "Medicine",
+          "focus": "Life & Health",
+          "key_texts": [
+            "Hoàng Đế Nội Kinh",
+            "Thương Hàn Luận",
+            "Nan Kinh"
+          ]
+        },
+        {
+          "name": "Mệnh (命)",
+          "english": "Destiny",
+          "focus": "Identity Systems",
+          "key_texts": [
+            "Tử Vi Đẩu Số Toàn Thư",
+            "Uyên Hải Tử Bình"
+          ]
+        },
+        {
+          "name": "Tướng (相)",
+          "english": "Observation",
+          "focus": "Human & Environment",
+          "key_texts": [
+            "Mã Tiên Tướng Pháp",
+            "Táng Thư",
+            "Thanh Nang Kinh"
+          ]
+        },
+        {
+          "name": "Bốc (卜)",
+          "english": "Divination",
+          "focus": "Decision & Timing",
+          "key_texts": [
+            "Kỳ Môn Độn Giáp",
+            "Đại Lục Nhâm",
+            "Thái Ất Thần Số"
+          ]
+        }
+      ]
+    },
+    {
+      "layer_name": "Lớp Hệ Thống Phụ Trợ",
+      "layer_id": "support_systems",
+      "components": [
+        {
+          "name": "Kinh Dịch (易经)",
+          "role": "Law of Change",
+          "scope": "Nền tảng triết lý biến đổi"
+        },
+        {
+          "name": "Tử Vi (紫微斗数)",
+          "role": "Time Architecture",
+          "scope": "Kiến trúc thời gian cá nhân"
+        },
+        {
+          "name": "Bát Tự (八字)",
+          "role": "Identity Architecture",
+          "scope": "Kiến trúc nhận diện cá nhân"
+        },
+        {
+          "name": "Kỳ Môn (奇门遁甲)",
+          "role": "Strategic Action",
+          "scope": "Hành động chiến lược"
+        },
+        {
+          "name": "Phong Thủy (风水)",
+          "role": "Structural Environment",
+          "scope": "Môi trường cấu trúc"
+        }
+      ]
+    },
+    {
+      "layer_name": "Lớp Ứng Dụng Hệ Thống",
+      "layer_id": "application_systems",
+      "components": [
+        {
+          "name": "Human Systems",
+          "description": "Hệ thống con người",
+          "methods": [
+            "Tử Vi",
+            "Bát Tự",
+            "Nhân Tướng"
+          ]
+        },
+        {
+          "name": "Organizational Systems",
+          "description": "Hệ thống tổ chức",
+          "methods": [
+            "Phong Thủy",
+            "Kỳ Môn",
+            "Tướng"
+          ]
+        },
+        {
+          "name": "Governance Systems",
+          "description": "Hệ thống quản trị",
+          "methods": [
+            "Thái Ất",
+            "Kỳ Môn",
+            "Ngũ Hành"
+          ]
+        },
+        {
+          "name": "Civilizational Systems",
+          "description": "Hệ thống văn minh",
+          "methods": [
+            "Thái Ất",
+            "Kinh Dịch"
+          ]
+        },
+        {
+          "name": "Complexity Systems",
+          "description": "Hệ thống phức hợp",
+          "methods": [
+            "Toàn bộ Ngũ Thuật"
+          ]
+        }
+      ]
+    }
+  ],
+  "methodology_model": {
+    "name": "Thiên-Địa-Nhân-Thời-Vị-Hành",
+    "steps": [
+      {
+        "step": 1,
+        "name": "Hiểu Nhân",
+        "variables": [
+          "Con Người",
+          "Thời Gian",
+          "Không Gian",
+          "Quy Luật"
+        ],
+        "output": "Nhận thức tổng thể"
+      },
+      {
+        "step": 2,
+        "name": "Thuận Địa",
+        "focus": "Không gian & Địa thế",
+        "method": "Tướng (Phong thủy)"
+      },
+      {
+        "step": 3,
+        "name": "Ứng Thiên",
+        "focus": "Năng lượng & Thiên thời",
+        "method": "Bốc (Thái Ất) + Mệnh (Đại vận)"
+      },
+      {
+        "step": 4,
+        "name": "Biết Thời",
+        "focus": "Thời điểm tối ưu",
+        "method": "Bốc (Kỳ Môn, Lục Nhâm)"
+      },
+      {
+        "step": 5,
+        "name": "Thành Vị",
+        "focus": "Định vị tổng hợp",
+        "method": "Mệnh + Tướng + Bốc"
+      },
+      {
+        "step": 6,
+        "name": "Hành Động",
+        "focus": "Thực thi",
+        "method": "Sơn + Y + Ngũ Thuật tổng hợp"
+      }
+    ]
+  },
+  "learning_pathway": {
+    "levels": [
+      {
+        "level": 1,
+        "name": "Foundations",
+        "focus": "Âm Dương → Ngũ Hành → Ngũ Thuật"
+      },
+      {
+        "level": 2,
+        "name": "Kinh Dịch",
+        "focus": "Change → Pattern → Principle"
+      },
+      {
+        "level": 3,
+        "name": "Thiên Văn - Lịch Pháp",
+        "focus": "Time → Cycles → Patterns"
+      },
+      {
+        "level": 4,
+        "name": "Mệnh Thuật",
+        "question": "Ta là ai?",
+        "method": "Bát Tự"
+      },
+      {
+        "level": 5,
+        "name": "Tướng Thuật",
+        "question": "Người đang biểu hiện gì?",
+        "method": "Nhân Tướng"
+      },
+      {
+        "level": 6,
+        "name": "Sơn Thuật",
+        "question": "Làm sao chuyển hóa bản thân?",
+        "method": "Tu luyện"
+      },
+      {
+        "level": 7,
+        "name": "Bốc Thuật",
+        "question": "Trong hoàn cảnh này nên làm gì?",
+        "method": "Kỳ Môn"
+      },
+      {
+        "level": 8,
+        "name": "Y Thuật",
+        "question": "Hệ sinh học vận hành thế nào?",
+        "method": "Đông Y"
+      },
+      {
+        "level": 9,
+        "name": "Tử Vi",
+        "question": "Ta đang ở thời điểm nào?",
+        "method": "Tử Vi Đẩu Số"
+      },
+      {
+        "level": 10,
+        "name": "Phong Thủy",
+        "question": "Môi trường tạo ra hành vi gì?",
+        "method": "Phong Thủy"
+      },
+      {
+        "level": 11,
+        "name": "Systems Thinking",
+        "focus": "Tích hợp tư duy hệ thống"
+      },
+      {
+        "level": 12,
+        "name": "Research Architect",
+        "focus": "Kiến trúc sư nghiên cứu"
+      }
+    ]
+  }
+}

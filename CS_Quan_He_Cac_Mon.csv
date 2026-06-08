@@ -1,0 +1,16 @@
+﻿Từ_Môn,Đến_Môn,Loại_Quan_Hệ,Mô_Tả
+Sơn,Y,Hỗ trợ,"Tu luyện Sơn (khí công, thiền) tăng cường hiệu quả Y (dưỡng sinh, chữa bệnh)"
+Y,Sơn,Hỗ trợ,Y học cung cấp cơ sở sinh lý cho tu luyện Sơn
+Mệnh,Tướng,Bổ sung,"Mệnh lý cho biết vận hội, Tướng cho biết biểu hiện hiện tại"
+Tướng,Mệnh,Bổ sung,Tướng xác nhận hoặc điều chỉnh nhận định từ Mệnh
+Bốc,Mệnh,Ứng dụng,Bốc giúp xác định thời điểm tối ưu cho các quyết định từ Mệnh
+Bốc,Tướng,Ứng dụng,Bốc giúp chọn thời điểm điều chỉnh phong thủy (Tướng)
+Sơn,Mệnh,Chuyển hóa,Tu luyện Sơn có thể cải biến vận mệnh (Mệnh)
+Mệnh,Y,Thông tin,"Mệnh lý cho biết thể chất, bệnh tật tiềm ẩn để Y phòng ngừa"
+Y,Mệnh,Thông tin,Y lý giải thích cơ chế sinh lý của các đặc điểm mệnh lý
+Tướng,Y,Chẩn đoán,"Nhân tướng giúp chẩn đoán bệnh (Y) qua sắc mặt, hình dáng"
+Sơn,Bốc,Nền tảng,Tu luyện Sơn (thiền định) tăng cường trực giác cho Bốc
+Bốc,Sơn,Hướng dẫn,Bốc giúp chọn thời điểm tu luyện Sơn tối ưu
+Kinh Dịch,Toàn bộ,Nền tảng,Kinh Dịch là nền tảng triết học cho toàn bộ Ngũ Thuật
+Ngũ Hành,Toàn bộ,Nền tảng,Ngũ Hành là hệ thống phân loại và quy luật cho toàn bộ Ngũ Thuật
+Âm Dương,Toàn bộ,Nền tảng,"Âm Dương là quy luật cơ bản nhất của vũ trụ, áp dụng cho mọi môn"

@@ -1,0 +1,21 @@
+﻿ID,Tên_Tiếng_Hán,Tên_Tiếng_Việt,Tên_Tiếng_Anh,Môn_Ngũ_Thuật,Thể_Loại,Thời_Kỳ,Nội_Dung_Chính,Mức_Độ_Quan_Trọng,Trạng_Thái_Số_Hóa
+TL001,黃帝內經,Hoàng Đế Nội Kinh,Yellow Emperor's Inner Canon,Y,Y học cổ truyền,Chiến Quốc - Hán,"Lý thuyết y học cơ bản: kinh lạc, ngũ tạng, âm dương ngũ hành trong y học",A,Có bản dịch đầy đủ
+TL002,金匱玉函,Kim Triện Ngọc Hàm,Golden Coffer Jade Box,Toàn bộ,Tổng hợp Ngũ Thuật,Truyền thuyết cổ,"Thiên thư do Hoàng Đế chép lại, chứa pháp môn tu luyện và Ngũ Thuật",A,Một phần
+TL003,奇門遁甲,Kỳ Môn Độn Giáp,Qimen Dunjia,Bốc,Bói toán chiến lược,Hán - Tam Quốc,"Hệ thống 3 bàn (Thiên-Địa-Nhân), 9 Can, Cửu cung Lạc Thư, Bát Quái",A,Có bản dịch
+TL004,大六壬,Đại Lục Nhâm,Da Liu Ren,Bốc,Bói toán tượng số,Hán,"Hệ thống tượng số phức tạp, đảo ngược Thiên Bàn và Địa Bàn so với Kỳ Môn",A,Một phần
+TL005,太乙神數,Thái Ất Thần Số,Taiyi Shenshu,Bốc,Bói toán quốc vận,Cổ đại,"Quẻ tượng 12 vận, suy đoán vận mệnh quốc gia và quy luật lịch sử",A,Hạn chế
+TL006,紫微斗數全書,Tử Vi Đẩu Số Toàn Thư,Complete Zi Wei Dou Shu,Mệnh,Mệnh lý học,Tống - Minh,"Lập lá số từ ngày giờ sinh, phân tích cung vị, sao tốt/xấu",A,Có bản dịch
+TL007,麻衣相法,Mã Tiên Tướng Pháp,Mayi Xiangfa,Tướng,Nhân tướng học,Tống,"Phương pháp xem tướng mặt, hình dạng, khí sắc con người",A,Có bản dịch
+TL008,八字命理,Bát Tự Mệnh Lý,Bazi / Four Pillars,Mệnh,Mệnh lý học,Đường - Tống,Phân tích 8 chữ Can Chi từ năm-tháng-ngày-giờ sinh,A,Có bản dịch
+TL009,易經,Kinh Dịch,I Ching / Book of Changes,Toàn bộ,Triết học & Bói toán,Chu,"64 quẻ, Bát Quái, lý thuyết biến đổi, âm dương ngũ hành",A+,Có nhiều bản dịch
+TL010,道德經,Đạo Đức Kinh,Tao Te Ching,Sơn,Triết học Đạo gia,Chiến Quốc,"Lý thuyết Đạo, vô vi, tự nhiên, tu luyện",A+,Có nhiều bản dịch
+TL011,莊子,Trang Tử,Zhuangzi,Sơn,Triết học Đạo gia,Chiến Quốc,"Triết lý tự do, tiêu dao, tu luyện tinh thần",A,Có bản dịch
+TL012,周易參同契,Chu Dịch Tham Đồng Khế,Zhouyi Cantong Qi,Sơn,Luyện đan,Hán,"Kết hợp Chu Dịch, Đạo Đức Kinh, luyện đan nội công",A,Một phần
+TL013,葬書,Táng Thư,Book of Burial,Tướng,Phong thủy Âm trạch,Đông Tấn,"Nguyên lý phong thủy mộ phần, khí thừa, long mạch",A,Có bản dịch
+TL014,青囊經,Thanh Nang Kinh,Qingnang Jing,Tướng,Phong thủy,Hán,"Kinh điển phong thủy, khí, hình, thế",A,Một phần
+TL015,神農本草經,Thần Nông Bản Thảo Kinh,Shennong Bencao Jing,Y,Dược học cổ,Hán,"365 vị thuốc, phân loại thượng-trung-hạ phẩm",A,Có bản dịch
+TL016,傷寒論,Thương Hàn Luận,Treatise on Cold Damage,Y,Y học lâm sàng,Hán,"Chẩn trị bệnh cảm mạo, phương pháp lục kinh biện chứng",A+,Có bản dịch
+TL017,難經,Nan Kinh,Classic of Difficulties,Y,Y học lý thuyết,Chiến Quốc - Hán,"81 câu hỏi về y lý, kinh mạch, châm cứu",A,Có bản dịch
+TL018,黃帝宅經,Hoàng Đế Trạch Kinh,Yellow Emperor's House Classic,Tướng,Phong thủy Dương trạch,Cổ đại,"Nguyên lý chọn nhà ở, phương vị, cách cục",A,Một phần
+TL019,果老星宗,Quả Lão Tinh Tông,Guolao Xingzong,Mệnh,Tinh tượng mệnh lý,Đường,"Hệ thống chiêm tinh Trung Hoa, 11 sao chủ",B+,Hạn chế
+TL020,淵海子平,Uyên Hải Tử Bình,Yuanhai Ziping,Mệnh,Bát Tự chuyên sâu,Tống,"Hệ thống hóa Bát Tự, thập thần, cách cục",A,Có bản dịch

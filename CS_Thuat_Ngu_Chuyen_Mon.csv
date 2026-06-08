@@ -1,0 +1,31 @@
+﻿ID,Thuật_Ngữ_Hán,Phiên_Âm,Dịch_Nghĩa,Phân_Loại,Môn_Liên_Quan,Giải_Thích_Chi_Tiết
+TN001,五術,Ngũ Thuật,Năm môn học thuật,Tổng quan,Toàn bộ,"Hệ thống 5 môn học thuật huyền bí: Sơn, Y, Mệnh, Tướng, Bốc"
+TN002,山,Sơn,Núi,Môn học,Sơn,"Môn tu luyện trên núi cao: thực thực, trúc cơ, huyền điển, quyền pháp, phù chú"
+TN003,医,Y,Y học,Môn học,Y,"Môn điều trị phòng bệnh: y lý, y phương, y trác, châm cứu, dưỡng sinh"
+TN004,命,Mệnh,Mệnh lý,Môn học,Mệnh,"Môn thấu tỏ vận mệnh: Tử Vi, Bát Tự, tinh tượng"
+TN005,相,Tướng,Tướng học,Môn học,Tướng,"Môn quan sát hình dạng: nhân tướng, gia tướng, mộ tướng, ấn tướng, danh tướng"
+TN006,卜,Bốc,Bói toán,Môn học,Bốc,"Môn dự đoán: Kỳ Môn, Lục Nhâm, Thái Ất, Trắc Cục"
+TN007,陰陽,Âm Dương,Âm và Dương,Triết lý,Toàn bộ,"Hai lực đối lập và thống nhất của vũ trụ, nền tảng của mọi quy luật Ngũ Thuật"
+TN008,五行,Ngũ Hành,Năm hành,Triết lý,Toàn bộ,"Kim-Mộc-Thủy-Hỏa-Thổ, hệ thống sinh khắc biến hóa"
+TN009,八卦,Bát Quái,Tám quẻ,Triết lý,Toàn bộ,"Hệ thống 8 biểu tượng mô tả trạng thái vũ trụ: Càn, Khảm, Cấn, Chấn, Tốn, Ly, Khôn, Đoài"
+TN010,天干,Thiên Can,Can trời,Lịch pháp,"Mệnh, Bốc","10 Can: Giáp, Ất, Bính, Đinh, Mậu, Kỷ, Canh, Tân, Nhâm, Quý"
+TN011,地支,Địa Chi,Chi đất,Lịch pháp,"Mệnh, Bốc","12 Chi: Tý, Sửu, Dần, Mão, Thìn, Tỵ, Ngọ, Mùi, Thân, Dậu, Tuất, Hợi"
+TN012,紫微斗數,Tử Vi Đẩu Số,Tử vi đấu số,Mệnh lý,Mệnh,"Hệ thống mệnh lý dựa vào ngày giờ sinh, lập lá số 12 cung, phân tích sao tốt/xấu"
+TN013,奇門遁甲,Kỳ Môn Độn Giáp,Kỳ môn độn giáp,Bốc,Bốc,"Hệ thống bói cao cấp: 3 bàn (Thiên-Địa-Nhân), 9 Can, Cửu cung, Bát Quái"
+TN014,大六壬,Đại Lục Nhâm,Đại lục nhâm,Bốc,Bốc,"Hệ thống tượng số phức tạp, đảo ngược Thiên Bàn và Địa Bàn so với Kỳ Môn"
+TN015,太乙神數,Thái Ất Thần Số,Thái ất thần số,Bốc,Bốc,"Môn tượng số 12 vận, suy đoán quốc vận và quy luật lịch sử"
+TN016,風水,Phong Thủy,Phong thủy,Tướng,Tướng,Nghệ thuật chọn và bố trí không gian sống để hài hòa với khí tự nhiên
+TN017,陽宅,Dương Trạch,Nhà ở,Tướng,Tướng,Phong thủy nhà ở cho người sống
+TN018,陰宅,Âm Trạch,Mộ phần,Tướng,Tướng,Phong thủy mộ phần cho người đã khuất
+TN019,食餌,Thực Thực,Ẩm thực dưỡng sinh,Sơn,Sơn,"Dùng thực phẩm để tăng cường thể chất, phương pháp dưỡng sinh qua ăn uống"
+TN020,筑基,Trúc Cơ,Xây nền,Sơn,Sơn,"Thiền định, tĩnh tọa để khống chế tinh-khí-thần, bước cơ bản tu luyện"
+TN021,玄典,Huyền Điển,Kinh điển huyền bí,Sơn,Sơn,Nghiên cứu kinh điển thánh hiền để tu tâm dưỡng tính
+TN022,拳法,Quyền Pháp,Phép quyền,Sơn,Sơn,"Võ thuật, khí công để rèn luyện thể phách"
+TN023,符咒,Phù Chú,Bùa chú,Sơn,Sơn,"Phương thuật thông linh, tránh tà trấn áp hung khí"
+TN024,天人合一,Thiên Nhân Hợp Nhất,Trời người hợp nhất,Triết lý,Toàn bộ,"Mối liên hệ hữu cơ giữa con người và tự nhiên, nguyên tắc cốt lõi của Ngũ Thuật"
+TN025,易經,Kinh Dịch,Kinh Dịch,Kinh điển,Toàn bộ,"Kinh điển cổ nhất về biến đổi, 64 quẻ, Bát Quái, nền tảng triết học Ngũ Thuật"
+TN026,八字,Bát Tự,Bát tự,Mệnh lý,Mệnh,"8 chữ Can Chi từ năm-tháng-ngày-giờ sinh, dùng để phân tích mệnh cục"
+TN027,十神,Thập Thần,Mười thần,Mệnh lý,Mệnh,"10 mối quan hệ Can Chi trong Bát Tự: Thiên Ấn, Chính Ấn, Thiên Tài, Chính Tài, Thiên Quan, Chính Quan, Thất Sát, Thực Thần, Thương Quan, Tỷ Kiến"
+TN028,九宮,Cửu Cung,Chín cung,Bốc,Bốc,"Hệ thống 9 ô vuông trong Lạc Thư, dùng trong Kỳ Môn và phong thủy"
+TN029,洛書,Lạc Thư,Lạc thư,Triết lý,"Bốc, Tướng","Biểu đồ số cổ đại, nền tảng của Cửu cung và nhiều hệ thống tượng số"
+TN030,河圖,Hà Đồ,Hà đồ,Triết lý,Toàn bộ,"Biểu đồ số cổ đại, nền tảng của Ngũ Hành và Bát Quái"
